@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> My First Website</title>
+</head>
+<body>
+
+<h1>My First Website</h1>
+<h5>Zildjian Carlisle V. Manahan</h5>
+<h5>11 - Polaris / Engineering</h5>
+<img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmtU14c674vmB8D2Zg5wM0L4SyANdgysJlR7xUv0siLFwiARjHlkXL_Zh6w35RIK1HCHCmNSsBE-hieIlaHXmeyaBHGGyeXgM-O7b9tseh9MlSmOFkX1p7ZLyhwqFTzzZwk5LRR=s680-w680-h510-rw">
+<img src="https://media.istockphoto.com/id/1348380003/photo/neurons-cells-system.jpg?s=612x612&w=0&k=20&c=xnxC7wzfepOgaHOOozJtzFO1gM4hrAypMHoj4PZAEh0=" width="500" height="510">
+<img src="https://media.istockphoto.com/id/637232082/photo/abstract-network-background.jpg?s=612x612&w=0&k=20&c=pVd2VErc82x6wjncc_mtlcNRMfUFACTUGmQE1C8FcK0=" width="500" height="510">
+<img src="https://www.btths.edu.ph/wp-content/uploads/2026/07/thos02-400x267.jpg" weight="500" height="510">
+<img src="https://www.btths.edu.ph/wp-content/uploads/2025/11/spirit-night-400x267.jpg" weight="500" height="510">
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3920.9413972598254!2d122.94586557583749!3d10.661656861298615!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33aed1b5f6f47ddf%3A0x7bccc3970ddd62a0!2sBacolod%20Tay%20Tung%20High%20School!5e0!3m2!1sen!2sph!4v1784267372156!5m2!1sen!2sph" width="560" height="315" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/DpwQOqkG2xA?si=M98tNzGYS7kxn9Ey" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
